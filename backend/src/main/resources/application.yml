@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: voice-typing-backend
+  servlet:
+    multipart:
+      max-file-size: 25MB
+      max-request-size: 30MB
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+app:
+  cors:
+    allowed-origins: http://127.0.0.1:5173,http://localhost:5173
+  speech:
+    offline:
+      model-path: models/vosk-model-small-cn-0.22

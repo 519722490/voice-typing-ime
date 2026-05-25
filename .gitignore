@@ -21,3 +21,7 @@ dist/
 
 # Logs
 *.log
+
+# Speech models
+backend/models/*
+!backend/models/README.md
